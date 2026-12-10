@@ -1,20 +1,19 @@
 # Jovan Pahal
 
-I like building software around things I actually use — school, telemetry, small business tools, websites, automation, and whatever else I get interested in.
+I build software for real-world problems, with an interest in web development, automation, data systems, and applied AI.
 
 ## Projects
 
-- **[F1 Dual Engineer](https://github.com/jlsp124/f1-dual-engineer)** — an F1 25 telemetry and race-engineering app for comparing two drivers live and after a session.
-- **[Atlas](https://github.com/jlsp124/atlas)** — a course companion I use for my own classes, with assignments, notes, search, progress tracking, and Japanese review.
-- **[RECPLACE Professional Centre](https://github.com/jlsp124/recplace)** — the website for a commercial development in Prince George, including construction updates, leasing information, and an interactive building view.
-- **[Mucho Cash Helper](https://github.com/jlsp124/mucho-cash-helper)** — a small checkout helper I made for cash and e-transfer orders at work.
+- **[RECPLACE Professional Centre](https://github.com/jlsp124/recplace)** — A commercial development website I designed and built, with leasing information, construction updates, and an interactive 3D building view.
+- **[Mucho Cash Helper](https://github.com/jlsp124/mucho-cash-helper)** — An unofficial checkout utility built and used in a restaurant, with offline ordering, configurable pricing, and cash-change calculations.
+- **[Concord Landing](https://github.com/jlsp124/concord-landing-concept)** — An independent interactive 3D urban development concept built with Three.js and real geographic data.
+- **[F1 Dual Engineer](https://github.com/jlsp124/f1-dual-engineer)** — A local-first F1 25 telemetry application for live driver comparison and post-session analysis.
 
-## What I’m into
+## Interests
 
-- web apps and useful little tools
-- telemetry and data
-- automation
-- Linux and local-first software
-- making projects feel finished instead of leaving them as demos
+- Software engineering and automation
+- AI systems and data engineering
+- Cryptography and distributed systems
+- Interactive web experiences
 
-Most of my random experiments stay private until they turn into something worth keeping.
+Most of my experiments stay private until they're worth sharing.
